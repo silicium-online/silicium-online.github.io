@@ -1,0 +1,167 @@
+[
+ {
+  "id": "batman",
+  "manifest": {
+   "format": "retro-virtual-machine",
+   "readOnly": true,
+   "name": "Batman Rising",
+   "meta": {
+    "description": "Released in December 2022 by the Batman Group, Batman Rising is an Amiga demo designed for Original Chipset (OCS) systems with 1 MB of RAM. The production won first place at the Posadas Party Autumn Edition and demonstrates what can be achieved on the standard Amiga chipset without additional hardware. It combines custom graphics, animation effects, and a soundtrack to present a cinematic interpretation of the Batman theme within the limitations of classic Amiga hardware."
+   },
+   "platform": "AMIGA",
+   "screenshot": "screenshot.png",
+   "version": "0.1b1",
+   "created": 1767225600,
+   "modified": 1767225600
+  },
+  "files": [
+   "manifest.json",
+   "workspace/Batman_Rises_disk1.adf",
+   "workspace/Batman_Rises_disk2.adf",
+   "workspace/config.retrosh",
+   "workspace/screenshot.png"
+  ]
+ },
+ {
+  "id": "china-challenge",
+  "manifest": {
+   "format": "retro-virtual-machine",
+   "readOnly": true,
+   "name": "China Challenge III",
+   "meta": {
+    "author": "Dirk Hoffmann, Gunther Nikl",
+    "description": "China Challenge III is a freeware Shanghai-style tile-matching game for the Amiga. The original game was written by Dirk Hoffmann in 1991; Gunther Nikl rewrote it in assembler in 1993, making it multitasking-friendly and adding music playback via the audio device. In this showcase, the disk's startup-sequence has been changed to launch the game directly instead of the Workbench. The disk also contains the game's assembler source code."
+   },
+   "platform": "AMIGA",
+   "screenshot": "screenshot.png",
+   "version": "0.1b1",
+   "created": 1796947200,
+   "modified": 1796947200
+  },
+  "files": [
+   "manifest.json",
+   "workspace/config.retrosh",
+   "workspace/df0.adf",
+   "workspace/kickslopstart-00-02-72.rom",
+   "workspace/screenshot.png"
+  ]
+ },
+ {
+  "id": "lemons",
+  "manifest": {
+   "format": "retro-virtual-machine",
+   "readOnly": true,
+   "name": "Lemons",
+   "meta": {
+    "author": "Stefan Junger",
+    "description": "Released in December 2026 by Stefan Junger, Lemons is a puzzle game for the Amiga and the Atari ST. In the tradition of the rescue puzzles of the early nineties, the player guides a crowd of marching lemons through 20 levels into the lemonade jug by giving them special skills. The game is controlled with the mouse. Press L on the title screen to switch between German and English. It is distributed under the GNU General Public License, version 3. The source code is available at github.com/sjunger/Retrogame_Lemons."
+   },
+   "platform": "AMIGA",
+   "screenshot": "screenshot.png",
+   "version": "0.1b1",
+   "created": 1798156800,
+   "modified": 1798156800
+  },
+  "files": [
+   "LICENSE.txt",
+   "manifest.json",
+   "workspace/config.retrosh",
+   "workspace/df0.adf",
+   "workspace/kickslopstart-00-02-72.rom",
+   "workspace/screenshot.png"
+  ]
+ },
+ {
+  "id": "paccer",
+  "manifest": {
+   "format": "retro-virtual-machine",
+   "readOnly": true,
+   "name": "Paccer",
+   "meta": {
+    "author": "Dirk Hoffmann",
+    "description": "Released in 1989, Paccer is a maze game for the Amiga in the tradition of Pac-Man. The player steers a yellow Paccer through a maze, eats dots and avoids four colored ghosts while advancing through increasingly difficult stages. The disk shows an intro by The Magic Artists and a text screen before the game loads. Press the left mouse button to continue and the joystick fire button to start the game."
+   },
+   "platform": "AMIGA",
+   "screenshot": "screenshot.png",
+   "version": "0.1b1",
+   "created": 1796947200,
+   "modified": 1796947200
+  },
+  "files": [
+   "manifest.json",
+   "workspace/config.retrosh",
+   "workspace/df0.adf",
+   "workspace/kickslopstart-00-02-72.rom",
+   "workspace/screenshot.png"
+  ]
+ },
+ {
+  "id": "rink-a-dink",
+  "manifest": {
+   "format": "retro-virtual-machine",
+   "created": 1767398400,
+   "modified": 1784308307,
+   "name": "Rink a Dink - Redux",
+   "meta": {
+    "author": "Lemon",
+    "description": "Released in 2013 by the Amiga demo group Lemon, Rink A Dink: Redux is an OCS/ECS demo created for the Oldskool Demo competition at Revision 2013, where it won first place. The production is a remake of the original Rink A Dink demo and combines classic Amiga demo effects such as plasma, vector graphics, and scrolling displays with a soundtrack by Magnar and Nuke. Due to its compatibility with standard Amiga hardware and its variety of effects, it has been used extensively as a reference production during the development and testing of vAmiga."
+   },
+   "platform": "AMIGA",
+   "readOnly": true,
+   "screenshot": "screenshot.png",
+   "version": "0.1b1"
+  },
+  "files": [
+   "manifest.json",
+   "workspace/config.retrosh",
+   "workspace/df0.adf",
+   "workspace/screenshot.png"
+  ]
+ },
+ {
+  "id": "state-of-the-art",
+  "manifest": {
+   "format": "retro-virtual-machine",
+   "readOnly": true,
+   "name": "State of the Art",
+   "meta": {
+    "author": "Spaceballs",
+    "description": "Released in December 1992 by the Norwegian demogroup Spaceballs, State of the Art is an Amiga 500 demo that won first place at The Party II. The production placed a strong emphasis on visual design and animation rather than focusing primarily on technical demonstrations of hardware effects. It combines a synchronized electronic soundtrack with rotoscoped animations of dancing silhouettes. The entire demo fits on a single floppy disk and runs on a standard Amiga 500 with 1 MB of RAM."
+   },
+   "platform": "AMIGA",
+   "screenshot": "screenshot.png",
+   "version": "0.1b1",
+   "created": 1767398400,
+   "modified": 1767398400
+  },
+  "files": [
+   "manifest.json",
+   "workspace/config.retrosh",
+   "workspace/df0.adf",
+   "workspace/screenshot.png"
+  ]
+ },
+ {
+  "id": "trap-runner",
+  "manifest": {
+   "format": "retro-virtual-machine",
+   "readOnly": true,
+   "name": "Trap Runner",
+   "meta": {
+    "author": "Night Owl Design",
+    "description": "Trap Runner is a platform game for the Amiga in which players navigate maze-like environments, avoid obstacles, and battle enemies while collecting items. The game includes various objectives, such as increasing the score, gaining extra lives, and completing special missions. It runs on OCS and ECS Amiga systems with at least 1 MB of RAM."
+   },
+   "platform": "AMIGA",
+   "screenshot": "screenshot.png",
+   "version": "0.1b1",
+   "created": 1767398400,
+   "modified": 1767398400
+  },
+  "files": [
+   "manifest.json",
+   "workspace/config.retrosh",
+   "workspace/df0.adf",
+   "workspace/screenshot.png"
+  ]
+ }
+]

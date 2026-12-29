@@ -1,0 +1,14 @@
+{
+    "format": "retro-virtual-machine",
+    "readOnly": true,
+    "name": "China Challenge III",
+    "meta": {
+        "author": "Dirk Hoffmann, Gunther Nikl",
+        "description": "China Challenge III is a freeware Shanghai-style tile-matching game for the Amiga. The original game was written by Dirk Hoffmann in 1991; Gunther Nikl rewrote it in assembler in 1993, making it multitasking-friendly and adding music playback via the audio device. In this showcase, the disk's startup-sequence has been changed to launch the game directly instead of the Workbench. The disk also contains the game's assembler source code."
+    },
+    "platform": "AMIGA",
+    "screenshot": "screenshot.png",
+    "version": "0.1b1",
+    "created": 1796947200,
+    "modified": 1796947200
+}

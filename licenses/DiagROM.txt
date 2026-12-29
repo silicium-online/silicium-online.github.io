@@ -1,0 +1,42 @@
+------------------------------------------------------------------------
+DiagROM 2 (https://github.com/ChuckyGang/DiagROMV2)
+------------------------------------------------------------------------
+
+License / Terms of Use
+
+This is my project. I wrote it, I maintain it, and I am the sole developer. (well with some exceptions)
+
+The source code is provided for reference only. It is not open for contributions. Do NOT submit pull requests or make changes without talking to me first. If you have a suggestion or idea, contact me BEFORE doing anything.
+
+You are free to use DiagROM however you want, including commercially. You may not distribute modified versions. Only my official releases are allowed.
+
+The source code is made publicly available so that if something happens to me, the project can live on. That is the only reason the source is public.
+
+------------------------------------------------------------------------
+DiagROM 1 (https://github.com/ChuckyGang/DiagROM)
+------------------------------------------------------------------------
+
+MIT License
+
+Copyright (c) 2017 John Hertell
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+IF This ROM is sold, if above 10eur+hardware cost 25% MUST be donated to
+an LEGITIMATE charity of some kind, like curing cancer for example...
