@@ -1,5 +1,29 @@
 [
  {
+  "id": "2048",
+  "manifest": {
+   "format": "retro-virtual-machine",
+   "readOnly": true,
+   "name": "2048",
+   "meta": {
+    "author": "Carlos Duarte do Nascimento (Chester)",
+    "description": "Released for the Atari 2600 in 2014, 2048 is a port of the popular number puzzle by Carlos Duarte do Nascimento, better known as Chester. Move the joystick to slide all tiles in one direction. Tiles with the same number merge, and the goal is to form the 2048 tile. Press the fire button of the left joystick to play alone, or the one of the right joystick to share the board with a second player. The game fits into a cartridge of only 2 KB. It is distributed under the MIT license. The source code is available at github.com/chesterbr/2048-2600."
+   },
+   "platform": "ATARI2600",
+   "screenshot": "screenshot.png",
+   "version": "0.1b1",
+   "created": 1798156800,
+   "modified": 1798156800
+  },
+  "files": [
+   "LICENSE.txt",
+   "manifest.json",
+   "workspace/2048.bin",
+   "workspace/config.retrosh",
+   "workspace/screenshot.png"
+  ]
+ },
+ {
   "id": "batman",
   "manifest": {
    "format": "retro-virtual-machine",
@@ -47,6 +71,101 @@
   ]
  },
  {
+  "id": "elite-code-mechanics",
+  "manifest": {
+   "format": "retro-virtual-machine",
+   "readOnly": true,
+   "name": "Elite Code Mechanics",
+   "meta": {
+    "author": "Abyss-Connection",
+    "description": "Released in 2020 by Abyss Connection, Elite Code Mechanics is a one-file demo for the Commodore 64 created for the Extended Color Mode (ECM) graphics competition. Every effect in the production is based on the C64's ECM display mode, a graphics mode with significant color restrictions that is relatively uncommon in demos. Accompanied by a soundtrack by Richard, the demo showcases a range of visual techniques built entirely within these constraints."
+   },
+   "platform": "C64",
+   "screenshot": "screenshot.png",
+   "version": "0.1b1",
+   "created": 1767398400,
+   "modified": 1767398400
+  },
+  "files": [
+   "manifest.json",
+   "workspace/config.retrosh",
+   "workspace/elite-code-mechanics.crt",
+   "workspace/screenshot.png"
+  ]
+ },
+ {
+  "id": "gladsheim",
+  "manifest": {
+   "format": "retro-virtual-machine",
+   "readOnly": true,
+   "name": "Gladsheim",
+   "meta": {
+    "author": "troydtaylor",
+    "description": "Released in November 2026, Gladsheim is a role-playing game for the Commodore 64. It combines a world map in the style of Ultima II with first-person dungeons in the style of The Bard's Tale. A party of four heroes sets out to win the five runestones that open the gate of Valhalla. The game is controlled with the keyboard: use W, A, S, and D to move, E to enter a town or a dungeon, and M to turn the music on or off. Saving a game requires a disk in drive 8 and the ROM of a VC1541. In this showcase, the program has been packed into a cartridge. It is distributed under the MIT license. The source code is available at github.com/troydtaylor/gladsheim."
+   },
+   "platform": "C64",
+   "screenshot": "screenshot.png",
+   "version": "0.1b1",
+   "created": 1798156800,
+   "modified": 1798156800
+  },
+  "files": [
+   "LICENSE.txt",
+   "manifest.json",
+   "workspace/config.retrosh",
+   "workspace/gladsheim.crt",
+   "workspace/screenshot.png"
+  ]
+ },
+ {
+  "id": "happybird",
+  "manifest": {
+   "format": "retro-virtual-machine",
+   "readOnly": true,
+   "name": "Paul's HappyBird",
+   "meta": {
+    "author": "Bruno Steux",
+    "description": "Released for the Atari 2600 in 2023, Paul's HappyBird is a colorful action game written in C by Bruno Steux. Press the fire button to make the bird flap its wings, and steer it through the gaps between the pipes. The game has an amateur and a pro mode, which are selected with the left difficulty switch, and it can be paused with the Color/BW switch. It is distributed under the GNU General Public License, version 3. The source code is available at github.com/steux/happybird."
+   },
+   "platform": "ATARI2600",
+   "screenshot": "screenshot.jpg",
+   "version": "0.1b1",
+   "created": 1798156800,
+   "modified": 1798156800
+  },
+  "files": [
+   "LICENSE.txt",
+   "manifest.json",
+   "workspace/config.retrosh",
+   "workspace/happybird.bin",
+   "workspace/screenshot.jpg"
+  ]
+ },
+ {
+  "id": "legendary-spear",
+  "manifest": {
+   "format": "retro-virtual-machine",
+   "readOnly": true,
+   "name": "Legendary Spear",
+   "meta": {
+    "author": "DChristianson",
+    "description": "Released for the Atari 2600 in 2021, Legendary Spear is a homebrew action game developed by DChristianson. The player controls a lone samurai who rides against wave after wave of enemy cavalry. The game was inspired by classics such as Stampede, Megamania, and Joust, and fits into a cartridge of only 2 KB. It is distributed under the MIT license. The source code is available at github.com/DChristianson/legendary-spear."
+   },
+   "platform": "ATARI2600",
+   "screenshot": "screenshot.png",
+   "version": "0.1b1",
+   "created": 1798156800,
+   "modified": 1798156800
+  },
+  "files": [
+   "LICENSE.txt",
+   "manifest.json",
+   "workspace/config.retrosh",
+   "workspace/legendary-spear.bin",
+   "workspace/screenshot.png"
+  ]
+ },
+ {
   "id": "lemons",
   "manifest": {
    "format": "retro-virtual-machine",
@@ -65,10 +184,57 @@
   "files": [
    "LICENSE.txt",
    "manifest.json",
+   "workspace/aros-20260820-ext.bin",
+   "workspace/aros-20260820-rom.bin",
    "workspace/config.retrosh",
    "workspace/df0.adf",
-   "workspace/kickslopstart-00-02-72.rom",
    "workspace/screenshot.png"
+  ]
+ },
+ {
+  "id": "moonspire",
+  "manifest": {
+   "format": "retro-virtual-machine",
+   "readOnly": true,
+   "name": "Moonspire: The Draxx War",
+   "meta": {
+    "author": "Dušan Milivojević",
+    "description": "Released in late 2017 by Dušan Milivojević, this preview showcases an early stage of a planned sequel to the 2014 Commodore 64 game Moonspire. Developed in collaboration with musician Ari Yliaho, it moves the action to a Draxx spaceship while retaining the exploration-based shoot-'em-up gameplay of the original and introducing updated graphics. Players explore a maze-like environment, hack at least 80% of the ship's computer terminals, and make their way to an evacuation pad. The project was never completed, although a larger unfinished version became available in 2021."
+   },
+   "platform": "C64",
+   "screenshot": "screenshot.png",
+   "version": "0.1b1",
+   "created": 1767398400,
+   "modified": 1767398400
+  },
+  "files": [
+   "manifest.json",
+   "workspace/config.retrosh",
+   "workspace/moonspire.crt",
+   "workspace/screenshot.png"
+  ]
+ },
+ {
+  "id": "norah",
+  "manifest": {
+   "format": "retro-virtual-machine",
+   "readOnly": true,
+   "created": 1767398400,
+   "modified": 1784988385,
+   "name": "To Norah",
+   "meta": {
+    "author": "Elysium, Wrath Designs",
+    "description": "Released in late 2020 by the demo groups Elysium and Wrath Designs, To Norah is a one-file demo for the Commodore 64 designed for systems equipped with two SID sound chips. Its soundtrack makes extensive use of the additional audio capabilities provided by the dual-SID configuration, including a convincing simulation of a Hammond organ."
+   },
+   "platform": "C64",
+   "screenshot": "screenshot.png",
+   "version": "0.1b1"
+  },
+  "files": [
+   "manifest.json",
+   "workspace/config.retrosh",
+   "workspace/screenshot.png",
+   "workspace/to_norah.crt"
   ]
  },
  {
@@ -142,6 +308,54 @@
   ]
  },
  {
+  "id": "thrust",
+  "manifest": {
+   "format": "retro-virtual-machine",
+   "readOnly": true,
+   "name": "Thrust",
+   "meta": {
+    "author": "Thomas Jentzsch",
+    "description": "Written for the Atari 2600 by Thomas Jentzsch between 1999 and 2002, Thrust is based on the classic C64 game by Jeremy C. Smith. Your mission is to steal Klystron Pods from the storage planets of the Intergalactic Empire. Move the joystick left or right to rotate the ship, push it up to thrust, and press the fire button to shoot. Pull it down to activate the shield and the tractor beam, which collects fuel and pods. The Select switch chooses one of five game variations. Included with the kind permission of Thomas Jentzsch for non-commercial use."
+   },
+   "platform": "ATARI2600",
+   "screenshot": "screenshot.jpg",
+   "version": "0.1b1",
+   "created": 1798156800,
+   "modified": 1798156800
+  },
+  "files": [
+   "Thrust.txt",
+   "manifest.json",
+   "workspace/config.retrosh",
+   "workspace/screenshot.jpg",
+   "workspace/thrust.bin"
+  ]
+ },
+ {
+  "id": "tiny-bubbles",
+  "manifest": {
+   "format": "retro-virtual-machine",
+   "readOnly": true,
+   "name": "Tiny Bubbles",
+   "meta": {
+    "author": "Pixs",
+    "description": "Written in 2021 by Pixs, Tiny Bubbles is a small puzzle game for the Commodore 64 in the style of Puzzle Bobble. It won the Cassette 50 Charity Competition, in which every game had to fit into 4 KB. Move the joystick in port 2 left and right to aim, and press the fire button to shoot a bubble. Three or more connected bubbles of the same color burst. In this showcase, the program has been packed into a cartridge. It is distributed under the GNU General Public License, version 3. The source code is available at github.com/SPixs/TinyBubbles."
+   },
+   "platform": "C64",
+   "screenshot": "screenshot.png",
+   "version": "0.1b1",
+   "created": 1798156800,
+   "modified": 1798156800
+  },
+  "files": [
+   "LICENSE.txt",
+   "manifest.json",
+   "workspace/config.retrosh",
+   "workspace/screenshot.png",
+   "workspace/tinybubbles.crt"
+  ]
+ },
+ {
   "id": "trap-runner",
   "manifest": {
    "format": "retro-virtual-machine",
@@ -162,6 +376,52 @@
    "workspace/config.retrosh",
    "workspace/df0.adf",
    "workspace/screenshot.png"
+  ]
+ },
+ {
+  "id": "vvvvvv",
+  "manifest": {
+   "format": "retro-virtual-machine",
+   "readOnly": true,
+   "name": "VVVVVV Demo",
+   "meta": {
+    "author": "Paul Koller",
+    "description": "Released as a playable demo in 2010, VVVVVV is a Commodore 64 adaptation of Terry Cavanagh's minimalist platform game. Created by Paul Koller, it recreates the original's gravity-flipping gameplay within the constraints of the C64 hardware. This early version includes the core game mechanics and several of the original levels, accompanied by a chiptune soundtrack adapted for the Commodore 64."
+   },
+   "platform": "C64",
+   "screenshot": "screenshot.png",
+   "version": "0.1b1",
+   "created": 1767398400,
+   "modified": 1767398400
+  },
+  "files": [
+   "manifest.json",
+   "workspace/VVVVVV.crt",
+   "workspace/config.retrosh",
+   "workspace/screenshot.png"
+  ]
+ },
+ {
+  "id": "wolfling",
+  "manifest": {
+   "format": "retro-virtual-machine",
+   "readOnly": true,
+   "name": "Wolfling",
+   "meta": {
+    "author": "Lazycow",
+    "description": "Released for the Commodore 64 in 2019, Wolfling is a homebrew action-platformer developed by Matthias Bock (better known as Lazycow). The game features a shape-shifting mechanic in which the protagonist, Ling, can transform between human and wolf forms by entering shafts of moonlight. Each form has its own controls, movement characteristics, and abilities, which are used to explore gothic environments, engage enemies, and solve environmental puzzles."
+   },
+   "platform": "C64",
+   "screenshot": "screenshot.png",
+   "version": "0.1b1",
+   "created": 1767398400,
+   "modified": 1767398400
+  },
+  "files": [
+   "manifest.json",
+   "workspace/config.retrosh",
+   "workspace/screenshot.png",
+   "workspace/wolfling14.crt"
   ]
  }
 ]
