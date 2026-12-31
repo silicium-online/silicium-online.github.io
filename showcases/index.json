@@ -94,6 +94,31 @@
   ]
  },
  {
+  "id": "eon",
+  "manifest": {
+   "format": "retro-virtual-machine",
+   "readOnly": true,
+   "name": "Eon",
+   "meta": {
+    "author": "The Black Lotus",
+    "description": "Released in April 2019 by The Black Lotus, Eon is a demo for the Amiga 500 with 1 MB of RAM. It won first place in the Amiga demo competition at Revision 2019 and received two Meteoriks awards, for the best direction and the best low-end production. The demo tells its story with a mix of drawn scenes, lightning effects, and animated 3D characters. It comes on two disks. When a small disk symbol appears in the lower left corner after about two and a half minutes, insert Eon2.adf into drive Df0. You find this disk in the menu of the drive."
+   },
+   "platform": "AMIGA",
+   "screenshot": "screenshot.png",
+   "version": "0.1b1",
+   "created": 1798675200,
+   "modified": 1798675200
+  },
+  "files": [
+   "manifest.json",
+   "media/Eon1.adf",
+   "media/Eon2.adf",
+   "workspace/config.retrosh",
+   "workspace/kickslopstart-00-02-74.rom",
+   "workspace/screenshot.png"
+  ]
+ },
+ {
   "id": "gladsheim",
   "manifest": {
    "format": "retro-virtual-machine",
@@ -262,52 +287,6 @@
   ]
  },
  {
-  "id": "rink-a-dink",
-  "manifest": {
-   "format": "retro-virtual-machine",
-   "created": 1767398400,
-   "modified": 1784308307,
-   "name": "Rink a Dink - Redux",
-   "meta": {
-    "author": "Lemon",
-    "description": "Released in 2013 by the Amiga demo group Lemon, Rink A Dink: Redux is an OCS/ECS demo created for the Oldskool Demo competition at Revision 2013, where it won first place. The production is a remake of the original Rink A Dink demo and combines classic Amiga demo effects such as plasma, vector graphics, and scrolling displays with a soundtrack by Magnar and Nuke. Due to its compatibility with standard Amiga hardware and its variety of effects, it has been used extensively as a reference production during the development and testing of vAmiga."
-   },
-   "platform": "AMIGA",
-   "readOnly": true,
-   "screenshot": "screenshot.png",
-   "version": "0.1b1"
-  },
-  "files": [
-   "manifest.json",
-   "workspace/config.retrosh",
-   "workspace/df0.adf",
-   "workspace/screenshot.png"
-  ]
- },
- {
-  "id": "state-of-the-art",
-  "manifest": {
-   "format": "retro-virtual-machine",
-   "readOnly": true,
-   "name": "State of the Art",
-   "meta": {
-    "author": "Spaceballs",
-    "description": "Released in December 1992 by the Norwegian demogroup Spaceballs, State of the Art is an Amiga 500 demo that won first place at The Party II. The production placed a strong emphasis on visual design and animation rather than focusing primarily on technical demonstrations of hardware effects. It combines a synchronized electronic soundtrack with rotoscoped animations of dancing silhouettes. The entire demo fits on a single floppy disk and runs on a standard Amiga 500 with 1 MB of RAM."
-   },
-   "platform": "AMIGA",
-   "screenshot": "screenshot.png",
-   "version": "0.1b1",
-   "created": 1767398400,
-   "modified": 1767398400
-  },
-  "files": [
-   "manifest.json",
-   "workspace/config.retrosh",
-   "workspace/df0.adf",
-   "workspace/screenshot.png"
-  ]
- },
- {
   "id": "thrust",
   "manifest": {
    "format": "retro-virtual-machine",
@@ -353,29 +332,6 @@
    "workspace/config.retrosh",
    "workspace/screenshot.png",
    "workspace/tinybubbles.crt"
-  ]
- },
- {
-  "id": "trap-runner",
-  "manifest": {
-   "format": "retro-virtual-machine",
-   "readOnly": true,
-   "name": "Trap Runner",
-   "meta": {
-    "author": "Night Owl Design",
-    "description": "Trap Runner is a platform game for the Amiga in which players navigate maze-like environments, avoid obstacles, and battle enemies while collecting items. The game includes various objectives, such as increasing the score, gaining extra lives, and completing special missions. It runs on OCS and ECS Amiga systems with at least 1 MB of RAM."
-   },
-   "platform": "AMIGA",
-   "screenshot": "screenshot.png",
-   "version": "0.1b1",
-   "created": 1767398400,
-   "modified": 1767398400
-  },
-  "files": [
-   "manifest.json",
-   "workspace/config.retrosh",
-   "workspace/df0.adf",
-   "workspace/screenshot.png"
   ]
  },
  {
