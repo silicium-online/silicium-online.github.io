@@ -47,6 +47,30 @@
   ]
  },
  {
+  "id": "bounstryk",
+  "manifest": {
+   "format": "retro-virtual-machine",
+   "readOnly": true,
+   "name": "Bounstryk",
+   "meta": {
+    "author": "Egar Garcia",
+    "description": "Released for the Atari 2600 in 2026, Bounstryk is a homebrew sports game by Egar Garcia that combines a bouncing ball with the body checks of air hockey. Move with the joystick, hit the ball with the fire button, and get it past your opponent. Press the fire button to leave the title screen and to start a match. Game Select changes the number of goals needed to win and the size of the goals. The computer controls the right player. To play against a friend, set the right difficulty switch to B. The Color/BW switch pauses the match. The game is distributed under the Apache License, version 2.0. The source code is available at github.com/egar-garcia/bounstryk."
+   },
+   "platform": "ATARI2600",
+   "screenshot": "screenshot.png",
+   "version": "0.1b1",
+   "created": 1798822176,
+   "modified": 1798822176
+  },
+  "files": [
+   "LICENSE.txt",
+   "manifest.json",
+   "workspace/bounstryk.bin",
+   "workspace/config.retrosh",
+   "workspace/screenshot.png"
+  ]
+ },
+ {
   "id": "china-challenge",
   "manifest": {
    "format": "retro-virtual-machine",
@@ -115,30 +139,6 @@
    "media/Eon2.adf",
    "workspace/config.retrosh",
    "workspace/kickslopstart-00-02-74.rom",
-   "workspace/screenshot.png"
-  ]
- },
- {
-  "id": "gladsheim",
-  "manifest": {
-   "format": "retro-virtual-machine",
-   "readOnly": true,
-   "name": "Gladsheim",
-   "meta": {
-    "author": "troydtaylor",
-    "description": "Released in November 2026, Gladsheim is a role-playing game for the Commodore 64. It combines a world map in the style of Ultima II with first-person dungeons in the style of The Bard's Tale. A party of four heroes sets out to win the five runestones that open the gate of Valhalla. The game is controlled with the keyboard: use W, A, S, and D to move, E to enter a town or a dungeon, and M to turn the music on or off. Saving a game requires a disk in drive 8 and the ROM of a VC1541. In this showcase, the program has been packed into a cartridge. It is distributed under the MIT license. The source code is available at github.com/troydtaylor/gladsheim."
-   },
-   "platform": "C64",
-   "screenshot": "screenshot.png",
-   "version": "0.1b1",
-   "created": 1798156800,
-   "modified": 1798156800
-  },
-  "files": [
-   "LICENSE.txt",
-   "manifest.json",
-   "workspace/config.retrosh",
-   "workspace/gladsheim.crt",
    "workspace/screenshot.png"
   ]
  },
@@ -332,29 +332,6 @@
    "workspace/config.retrosh",
    "workspace/screenshot.png",
    "workspace/tinybubbles.crt"
-  ]
- },
- {
-  "id": "vvvvvv",
-  "manifest": {
-   "format": "retro-virtual-machine",
-   "readOnly": true,
-   "name": "VVVVVV Demo",
-   "meta": {
-    "author": "Paul Koller",
-    "description": "Released as a playable demo in 2010, VVVVVV is a Commodore 64 adaptation of Terry Cavanagh's minimalist platform game. Created by Paul Koller, it recreates the original's gravity-flipping gameplay within the constraints of the C64 hardware. This early version includes the core game mechanics and several of the original levels, accompanied by a chiptune soundtrack adapted for the Commodore 64."
-   },
-   "platform": "C64",
-   "screenshot": "screenshot.png",
-   "version": "0.1b1",
-   "created": 1767398400,
-   "modified": 1767398400
-  },
-  "files": [
-   "manifest.json",
-   "workspace/VVVVVV.crt",
-   "workspace/config.retrosh",
-   "workspace/screenshot.png"
   ]
  },
  {
