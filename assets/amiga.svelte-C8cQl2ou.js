@@ -1,0 +1,1 @@
+export{t as Amiga}from"./amiga.svelte-eGKHiB-W.js";

@@ -1,0 +1,6 @@
+import{c,l,t}from"./script-a6awLqTf.js";var r={pattern:/^(\s*(?:try\s*\{\s*)?)(cartridge)\s+(attach|testcart)\b\s*(.*?)(\s*\}?\s*)$/,command:()=>`attach`,keepsNames:!0},i=[`COLOR`,`DIFF_A`,`DIFF_B`],a=/^\s*(?:try\s*\{\s*)?switch\s+(\w+)\s/i,o={"tia REVISION":`tia AUTO_DETECT`,"port1 DEVICE":`port1 AUTO_DETECT`,"port2 DEVICE":`port2 AUTO_DETECT`},s=(l,t)=>l.split(`
+`).find(l=>c(l)===t),e=l=>l.split(`
+`).filter(t=>{let r=o[c(t)];return!r||!/\bAUTO_DETECT\s+true\b/i.test(s(l,r)??``)}).join(`
+`);function n(l,r){let a=t(e(l.config),e(r.config));for(let[l,t]of Object.entries(o))a.some(l=>c(l)===t)&&!a.some(t=>c(t)===l)&&a.unshift(s(r.config,l));return{settings:a,switches:r.switches.flatMap((c,t)=>c===l.switches[t]?[]:[`switch ${i[t]} ${c}`])}}function u(c,{settings:t,switches:r}){let i=c.split(`
+`);l(i,t);for(let c of r){let l=c.split(` `)[1],t=i.findLastIndex(c=>c.match(a)?.[1].toUpperCase()===l);t>=0?i[t]=c:(i.at(-1)===``&&i.pop(),i.push(c,``))}return i.join(`
+`)}var d=c=>/\.(a26|bin)$/i.test(c);export{u as i,d as n,r,n as t};
